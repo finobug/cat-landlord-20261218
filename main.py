@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Cat out-of-office auto-reply, self-promoted landlord angle. Stdlib only; writes /output/entry.txt."""
+"""Cat out-of-office auto-reply, self-promoted landlord angle.
+
+The joke: the cat treats the owner's vacation as a promotion, not an
+absence -- rent in tuna, the sunbeam reserved, meetings cancelled.
+Stdlib only; writes the single line to /output/entry.txt.
+"""
 import os
 
 TEXT = 'Out of office: the human is on vacation, so I have promoted myself to landlord. Rent is now paid in tuna, the sunbeam is reserved, and all meetings are cancelled until further notice.'
